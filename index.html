@@ -1,46 +1,163 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>C Ji 的个人主页 | 次元手记</title>
-<meta name="description" content="C Ji 的个人主页 — 记录番剧与生活">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>❄</text></svg>">
-<style>
-*{box-sizing:border-box}html,body{margin:0;min-height:100%}
-body{font-family:ui-rounded,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;color:#173a4d;background:linear-gradient(160deg,#eaf6fc 0%,#f7fcff 45%,#dceef8 100%);display:grid;place-items:center;min-height:100svh;overflow:hidden}
-#snow{position:fixed;inset:0;pointer-events:none}
-.card{position:relative;text-align:center;padding:3rem 2.5rem;max-width:min(92vw,480px);background:rgba(255,255,255,.55);border:1px solid rgba(255,255,255,.8);border-radius:28px;backdrop-filter:blur(14px);box-shadow:0 24px 60px rgba(70,130,170,.18)}
-.avatar{width:112px;height:112px;margin:0 auto 1.2rem;border-radius:50%;display:grid;place-items:center;font-size:3rem;color:#fff;background:radial-gradient(circle at 30% 25%,#bfe6f7,#5aa7cf 70%);border:4px solid #fff;box-shadow:0 10px 28px rgba(90,167,207,.45)}
-h1{margin:.2rem 0;font-size:1.9rem;letter-spacing:.04em}
-.quote{color:#4a7186;margin:.6rem 0 1.8rem}
-.links{display:flex;gap:.7rem;justify-content:center;flex-wrap:wrap}
-.links a{text-decoration:none;color:#1d5b7d;background:rgba(255,255,255,.75);border:1px solid #cfe7f3;padding:.55rem 1.1rem;border-radius:999px;transition:.2s}
-.links a:hover{background:#5aa7cf;color:#fff;transform:translateY(-2px)}
-.enter{display:inline-block;margin-top:1.4rem;text-decoration:none;font-weight:600;color:#fff;background:linear-gradient(135deg,#6db9dd,#3f8fbc);padding:.8rem 2.2rem;border-radius:999px;box-shadow:0 12px 26px rgba(63,143,188,.35)}
-.enter:hover{filter:brightness(1.07)}
-footer{position:fixed;bottom:1rem;left:0;right:0;text-align:center;color:#7fa3b5;font-size:.8rem}
-@media (prefers-color-scheme:dark){body{color:#e6f3fa;background:linear-gradient(160deg,#0b2233,#102f45 55%,#0a1c2b)}.card{background:rgba(16,47,69,.55);border-color:rgba(160,210,240,.25)}.quote{color:#a9c9da}.links a{background:rgba(255,255,255,.08);color:#cfe9f6;border-color:rgba(160,210,240,.3)}}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0e0e0e" media="(prefers-color-scheme: dark)">
+  <title>C Ji</title>
+  <meta name="description" content="C Ji’s personal index: anime, cooking, a podcast, and the chapters so far.">
+  <link rel="canonical" href="https://h.nyxel.me/">
+  <meta property="og:title" content="C Ji">
+  <meta property="og:site_name" content="C Ji">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://h.nyxel.me/">
+  <meta name="twitter:card" content="summary">
+  <meta property="og:description" content="Anime I keep, food I make, and the chapters so far.">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="favicon-16.png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Jersey+15&family=Pixelify+Sans:wght@400;500;600&family=Silkscreen&display=swap">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<canvas id="snow" aria-hidden="true"></canvas>
-<main class="card">
-  <div class="avatar" aria-hidden="true">❄</div>
-  <h1>C Ji</h1>
-  <p class="quote">“记录番剧与生活。”</p>
-  <nav class="links">
-    <a href="https://github.com/nyxioe" target="_blank" rel="noopener">GitHub</a>
-  </nav>
-  <a class="enter" href="https://blog.nyxel.me">进入博客</a>
-</main>
-<footer>© <span id="y"></span> C Ji · 次元手记</footer>
-<script>
-document.getElementById('y').textContent=new Date().getFullYear();
-const c=document.getElementById('snow'),x=c.getContext('2d');let W,H,flakes=[];
-function size(){W=c.width=innerWidth;H=c.height=innerHeight;flakes=Array.from({length:Math.min(140,W/9)},()=>({x:Math.random()*W,y:Math.random()*H,r:Math.random()*2.2+.6,s:Math.random()*.7+.3,d:Math.random()*1-.5}))}
-size();addEventListener('resize',size);
-(function tick(){x.clearRect(0,0,W,H);x.fillStyle='rgba(255,255,255,.85)';for(const f of flakes){x.beginPath();x.arc(f.x,f.y,f.r,0,7);x.fill();f.y+=f.s;f.x+=f.d*.4;if(f.y>H){f.y=-4;f.x=Math.random()*W}}requestAnimationFrame(tick)})();
-</script>
+  <a class="skip-link" href="#content">Skip to content</a>
+
+  <main id="content" tabindex="-1">
+
+    <!-- ───────── Home ───────── -->
+    <div class="view home" data-route="">
+      <div class="sky" data-sky aria-hidden="true" hidden></div>
+      <header class="masthead" data-masthead></header>
+
+      <section class="hero">
+        <div class="hero-text">
+          <figure class="avatar" data-avatar></figure>
+          <p class="eyebrow">A personal index</p>
+          <h1>Hi, I’m C Ji.</h1>
+          <p class="intro">I watch anime season by season, cook Mediterranean food for one, host a weekly anime podcast, and look after a golden hamster. This is where I keep track of it all.</p>
+        </div>
+
+        <section class="now" aria-labelledby="now-title">
+          <div class="now-head">
+            <h2 id="now-title">Now</h2>
+            <span data-updated></span>
+          </div>
+          <dl class="facts" data-now></dl>
+        </section>
+      </section>
+
+      <figure class="timeline-figure">
+        <div class="figure-head">
+          <span class="fig-label">Timeline</span>
+          <span class="figure-rule" aria-hidden="true"></span>
+          <span class="fig-range">2026 → now</span>
+          <button id="replay" class="replay" type="button" aria-label="Play the timeline again" title="Play it again">↻</button>
+        </div>
+        <svg id="timeline" viewBox="0 0 900 400" role="group" aria-label="My timeline, from 2026 to now. Use Tab to move through chapters, habits, and personal bests."></svg>
+        <ul class="tl-legend" aria-hidden="true">
+          <li><span class="key key-bar pat-1"></span>chapter</li>
+          <li><span class="key key-tick"></span>detail</li>
+          <li><span class="key key-dash"></span>habit</li>
+          <li><span class="key key-mark"></span>personal best</li>
+          <li class="tl-hint">Tap anything for details.</li>
+        </ul>
+        <figcaption class="lens" id="lens">
+          <button class="lens-close" type="button" aria-label="Close">×</button>
+          <p class="lens-kicker">Up close</p>
+          <p class="lens-title">Hover over or tap the timeline.</p>
+          <p class="lens-meta">Each bar is a chapter. The dashed lines are habits I’ve kept since before 2026.</p>
+          <a class="lens-more" href="#/" hidden></a>
+        </figcaption>
+      </figure>
+
+      <nav class="index" aria-label="Index">
+        <a href="#/about"><span class="cur" aria-hidden="true">&gt;</span><span class="name">About</span><span class="what">a little about me</span></a>
+        <a href="#/reading"><span class="cur" aria-hidden="true">&gt;</span><span class="name">Reading</span><span class="what">books that stayed with me</span></a>
+        <a href="#/kitchen"><span class="cur" aria-hidden="true">&gt;</span><span class="name">Kitchen</span><span class="what">what I cook, Mediterranean style</span></a>
+        <a href="#/work"><span class="cur" aria-hidden="true">&gt;</span><span class="name">Chapters</span><span class="what">where I’ve been</span></a>
+        <a href="#/visitors"><span class="cur" aria-hidden="true">&gt;</span><span class="name">Visitors</span><span class="what">who’s dropped by, and from where</span></a>
+      </nav>
+
+      <footer class="footer" data-social></footer>
+    </div>
+
+    <!-- ───────── About ───────── -->
+    <div class="view page" data-route="about" hidden>
+      <header class="masthead" data-masthead></header>
+      <p class="eyebrow">A little about me</p>
+      <h1>About</h1>
+      <div class="prose">
+        <p>I’m C Ji. I live in Beijing, keep an anime blog called 次元手记, and host a weekly anime podcast with Alex.</p>
+        <p>The blog started in December 2026: seasonal anime notes, a Bangumi broadcast page, and podcast notes. The podcast goes out every Monday morning, 5–15 minutes, in Chinese.</p>
+        <p>I like having a few things going at once: a show next to a recipe, a long episode to work through an idea, a hamster to look after in between.</p>
+        <h2>Off the clock</h2>
+        <p>I watch anime season by season, cook Mediterranean food for one, and take care of a golden hamster who has been with me for 200+ days.</p>
+        <p>I also have a soft spot for cats — the podcast host is Cat Cat, after 猫猫 in 药屋少女的呢喃.</p>
+        <h2>Say hi</h2>
+        <p>The blog is the best place to find me: <a href="https://blog.nyxel.me">blog.nyxel.me</a>. Comments there run on giscus, with a GitHub account.</p>
+        <p class="credit">Design based on <a href="https://github.com/xinrui-z/xinrui-z.github.io">xinrui-z.github.io</a> by Xinrui Zhou (MIT).</p>
+      </div>
+      <footer class="footer" data-social></footer>
+    </div>
+
+    <!-- ───────── Reading ───────── -->
+    <div class="view page wide" data-route="reading" hidden>
+      <header class="masthead" data-masthead></header>
+      <p class="eyebrow">Reading</p>
+      <h1>Bookshelf</h1>
+      <p class="lede">Books that stayed with me, and what I took from each.</p>
+      <div class="reading-list" data-reading-list></div>
+      <footer class="footer" data-social></footer>
+    </div>
+
+    <!-- ───────── Kitchen ───────── -->
+    <div class="view page wide" data-route="kitchen" hidden>
+      <header class="masthead" data-masthead></header>
+      <p class="eyebrow">Kitchen</p>
+      <h1>Kitchen index</h1>
+      <p class="lede">Dishes I like to make, Mediterranean style, one person’s worth.</p>
+      <div class="kitchen-grid" data-kitchen-list></div>
+      <footer class="footer" data-social></footer>
+    </div>
+
+    <!-- ───────── Chapters ───────── -->
+    <div class="view page" data-route="work" hidden>
+      <header class="masthead" data-masthead></header>
+      <p class="eyebrow">Chapters</p>
+      <h1>Chapters</h1>
+      <p class="lede">The big stretches so far, newest first.</p>
+      <div data-chapters></div>
+      <footer class="footer" data-social></footer>
+    </div>
+
+    <!-- ───────── Visitors ───────── -->
+    <div class="view page wide" data-route="visitors" hidden>
+      <header class="masthead" data-masthead></header>
+      <p class="eyebrow">Visitors</p>
+      <h1>Who’s dropped by</h1>
+      <p class="lede">Every square is a city someone has visited from. Watch for a while and you may catch someone arriving.</p>
+      <div data-visitors></div>
+      <footer class="footer" data-social></footer>
+    </div>
+
+  </main>
+
+  <noscript>
+    <div class="page">
+      <h1>C Ji</h1>
+      <p>A personal index of anime, cooking, and the chapters so far.</p>
+      <p><a href="https://blog.nyxel.me">Blog</a> · <a href="https://github.com/nyxioe">GitHub</a></p>
+    </div>
+  </noscript>
+
+  <script src="data.js"></script>
+  <script src="globe-land.js"></script>
+  <script src="globe.js"></script>
+  <script src="weather.js"></script>
+  <script src="script.js"></script>
 </body>
 </html>
