@@ -161,10 +161,10 @@ window.LIFE = {
       blurb: '次元手记 — 记录番剧与生活. An anime blog at blog.nyxel.me.',
       page: {
         label: '2026–now', title: '次元手记', when: 'Dec 2026 – now',
-        text: 'An anime blog: 记录番剧与生活. Built on Astro, with a weekly broadcast page, a podcast notes page, and a personal homepage at h.nyxel.me.',
+        text: 'An anime blog: 记录番剧与生活. Built on Astro, with a weekly broadcast page, a podcast notes page, and a personal homepage at i.nyxel.me.',
         list: [
           ['8 Dec 2026', 'Blog launched as 次元手记 on Astro'],
-          ['9 Dec 2026', 'Personal homepage went live at h.nyxel.me'],
+          ['9 Dec 2026', 'Personal homepage went live at i.nyxel.me'],
           ['10 Dec 2026', 'Bangumi broadcast page, on the public Bangumi API'],
           ['11 Dec 2026', '《药屋少女的呢喃：热评里的猫猫，和我的看法》 published'],
         ],
