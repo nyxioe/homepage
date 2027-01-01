@@ -5,7 +5,7 @@
 window.SITE = {
   name: 'C Ji',
   github: 'nyxioe',
-  updated: 'Dec 2026', // shown on the Now box and in the footer
+  updated: 'Jan 2027', // shown on the Now box and in the footer
 
   // Footer and contact. Leave a value empty to hide it.
   links: {
@@ -29,9 +29,10 @@ window.SITE = {
   // The Now box on the front page: [label, text]. Refresh it every month or two.
   now: [
     ['Reading', '《万历的紫禁城》, by 徐腾'],
-    ['Watching', '2026 秋季新番，药屋少女的呢喃 S3'],
+    ['Watching', '2026 秋季档收官，2027 冬季新番开播在即'],
     ['Cooking', '地中海风味一周菜单，一人份'],
-    ['Podcast', '每周一的动漫播客，和 Alex 一起聊番'],
+    ['Podcast', '动漫播客第 7 集：年末终章周，每周一更新'],
+    ['Blogging', '次元手记海盐蓝新装，《2027 年了》已发布'],
   ],
 
   // The portrait card at the top of the front page. 64 × 64, "#" = ink, "." = paper.
@@ -148,12 +149,16 @@ window.LIFE = {
           ['Nov 2026', 'Pilot: 《2026秋季新番：续作大年》'],
           ['30 Nov 2026', 'Episode 3: Fool Night and the JOJO finale batch'],
           ['7 Dec 2026', 'Episode 4: the JOJO batch, three topics in one'],
+          ['14 Dec 2026', 'Episode 5: 跨年排播战'],
+          ['21 Dec 2026', 'Episode 6: Jump Festa 把 2027 排满了'],
+          ['28 Dec 2026', 'Episode 7: 年末终章周'],
         ],
       },
       leaves: [
         { title: 'Pilot episode', year: 'Nov 2026', text: '《2026秋季新番：续作大年》, the first try.' },
         { title: 'Episode 3', year: '30 Nov 2026', text: 'Fool Night, all 12 episodes at once, and the JOJO finale batch.' },
         { title: 'Episode 4', year: '7 Dec 2026', text: 'Three topics folded into one episode.' },
+        { title: 'Episode 7', year: '28 Dec 2026', text: '年末终章周 — the year-end finales.' },
       ],
     },
     {
@@ -161,18 +166,23 @@ window.LIFE = {
       blurb: '次元手记 — 记录番剧与生活. An anime blog at blog.nyxel.me.',
       page: {
         label: '2026–now', title: '次元手记', when: 'Dec 2026 – now',
-        text: 'An anime blog: 记录番剧与生活. Built on Astro, with a weekly broadcast page, a podcast notes page, and a personal homepage at i.nyxel.me.',
+        text: 'An anime blog: 记录番剧与生活. Built on Astro, sea-salt blue since late December, with a weekly broadcast page, podcast notes, and Waline comments.',
         list: [
           ['8 Dec 2026', 'Blog launched as 次元手记 on Astro'],
           ['9 Dec 2026', 'Personal homepage went live at i.nyxel.me'],
           ['10 Dec 2026', 'Bangumi broadcast page, on the public Bangumi API'],
           ['11 Dec 2026', '《药屋少女的呢喃：热评里的猫猫，和我的看法》 published'],
+          ['15 Dec 2026', '《初雪即暴雪：北京的雪，和古人笔下的雪》 published'],
+          ['30 Dec 2026', 'Sea-salt blue visual rework, pink retired'],
+          ['1 Jan 2027', '《2027 年了》 published'],
         ],
       },
       leaves: [
         { title: 'Blog launch', year: '8 Dec 2026', text: '次元手记 went live at blog.nyxel.me.' },
         { title: 'Bangumi page', year: '10 Dec 2026', text: 'A weekly broadcast page using the public Bangumi API, no account needed.' },
         { title: '药屋 article', year: '11 Dec 2026', text: 'Hot comments on 药屋少女的呢喃, plus my own take.' },
+        { title: 'Sea-salt rework', year: '30 Dec 2026', text: 'The blog went sea-salt blue; snowflakes in the footer.' },
+        { title: '2027 年了', year: '1 Jan 2027', text: 'A New Year note to open 2027.' },
       ],
     },
   ],
